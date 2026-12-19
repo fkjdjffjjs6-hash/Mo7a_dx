@@ -25,4 +25,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: mo7adv/mo7a-dx:latest
+          tags: mo7a/mo7a-dx:latest
